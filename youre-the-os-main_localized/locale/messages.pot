@@ -1,0 +1,441 @@
+# Translations template for PROJECT.
+# Copyright (C) 2025 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2025.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-11-24 23:49+0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: src/auto.py:107 src/scenes/main_menu.py:39 src/scenes/main_menu.py:91
+msgid "Custom"
+msgstr ""
+
+#: src/auto.py:141 src/scenes/main_menu.py:134
+msgid "Difficulty: "
+msgstr ""
+
+#: src/scenes/main_menu.py:77
+msgid "Language"
+msgstr ""
+
+#: src/config/difficulty_levels.py:95
+msgid "Easy"
+msgstr ""
+
+#: src/config/difficulty_levels.py:96
+msgid "Normal"
+msgstr ""
+
+#: src/config/difficulty_levels.py:97
+msgid "Hard"
+msgstr ""
+
+#: src/config/difficulty_levels.py:98
+msgid "Harder"
+msgstr ""
+
+#: src/config/difficulty_levels.py:99
+msgid "Insane"
+msgstr ""
+
+#: src/scene_objects/about_dialog.py:11 src/scene_objects/hotkey_dialog.py:11
+#: src/scene_objects/in_game_menu_dialog.py:13
+msgid "Close"
+msgstr ""
+
+#: src/scene_objects/custom_settings_dialog.py:81
+#: src/scene_objects/custom_settings_dialog.py:83
+msgid "Yes"
+msgstr ""
+
+#: src/scene_objects/custom_settings_dialog.py:81
+#: src/scene_objects/custom_settings_dialog.py:85
+#: src/scene_objects/custom_settings_dialog.py:129
+msgid "No"
+msgstr ""
+
+#: src/scene_objects/custom_settings_dialog.py:101
+msgid "Start"
+msgstr ""
+
+#: src/scene_objects/custom_settings_dialog.py:104
+msgid "Cancel"
+msgstr ""
+
+#: src/scene_objects/game_over_dialog.py:16
+msgid "Play Again"
+msgstr ""
+
+#: src/scene_objects/game_over_dialog.py:20
+msgid "Main Menu"
+msgstr ""
+
+#: src/scene_objects/in_game_menu_dialog.py:11
+msgid "Restart Game"
+msgstr ""
+
+#: src/scene_objects/in_game_menu_dialog.py:12
+msgid "Return to Main Menu"
+msgstr ""
+
+#: src/scene_objects/process_manager.py:114
+msgid "Auto-Sort"
+msgstr ""
+
+#: src/scene_objects/sort_button.py:9
+msgid "Sort"
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:17
+msgid "Version "
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:21
+msgid "This game is published under the GNU General Public License Version 3."
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:27
+msgid "Asset Credits and Licenses:"
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:30
+msgid "Game icon/logo: original image by Muhammat Sukirman (CC BY 3.0)."
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:34
+msgid "Primary font: VT323 by Peter Hull (SIL Open Font License)."
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:38
+msgid "Secondary font: Victor Mono by Rune Bjørnerås (SIL Open Font License)."
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:42
+msgid "All emojis are from OpenMoji.org (CC BY-SA 4.0)."
+msgstr ""
+
+#: src/scene_objects/views/about_dialog_view.py:46
+msgid ""
+"Image in the \"YOU GOT REBOOTED!\" dialog is by Aleksandar Cvetanović "
+"(CC0)."
+msgstr ""
+
+#: src/scene_objects/views/cpu_view.py:13
+msgid "CPU "
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:15
+msgid "Custom Settings"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:17
+msgid "# CPUs"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:19
+msgid "# Processes at startup"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:21
+msgid "Max # Processes"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:23
+msgid "# RAM Rows"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:25
+msgid "Swap Latency"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:27
+msgid "Parallel Swaps"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:29
+msgid "New Process Probability"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:31
+msgid "Priority Process Probability"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:33
+msgid "I/O Probability"
+msgstr ""
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:35
+msgid "Enable Graceful Termination"
+msgstr ""
+
+#: src/constants.py:40
+msgid "None"
+msgstr ""
+
+#: src/constants.py:41
+msgid "Low"
+msgstr ""
+
+#: src/constants.py:42
+msgid "Medium"
+msgstr ""
+
+#: src/constants.py:43
+msgid "High"
+msgstr ""
+
+#: src/constants.py:44
+msgid "Higher"
+msgstr ""
+
+#: src/scene_objects/views/difficulty_selection_label_view.py:12
+msgid "Select Difficulty:"
+msgstr ""
+
+#: src/scene_objects/views/game_over_dialog_view.py:18
+msgid "YOU GOT REBOOTED!"
+msgstr ""
+
+#: src/scene_objects/views/game_over_dialog_view.py:20
+msgid "UPTIME: "
+msgstr ""
+
+#: src/scene_objects/views/game_over_dialog_view.py:24
+msgid "SCORE: "
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:14 src/scenes/main_menu.py:60
+msgid "Hotkeys"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:17
+msgid "Step up your game by using these hotkeys:"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:30
+msgid "Process I/O events"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:34
+msgid "Remove process from a CPU between #1 and #9"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:38
+msgid "Remove process from CPU #10"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:42
+msgid "Remove process from a CPU between #11 and #16"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:46
+msgid "Swap a whole row of memory pages at once"
+msgstr ""
+
+#: src/scene_objects/views/hotkey_dialog_view.py:50
+msgid "Sort Processes (once Sort button is available)"
+msgstr ""
+
+#: src/scene_objects/views/io_queue_view.py:26
+#, python-brace-format
+msgid "I/O EVENTS ({count})"
+msgstr ""
+
+#: src/scene_objects/views/page_manager_view.py:13
+msgid "Memory Pages in RAM :"
+msgstr ""
+
+#: src/scene_objects/views/page_manager_view.py:15
+msgid "Memory Pages on Disk :"
+msgstr ""
+
+#: src/scene_objects/views/process_manager_view.py:14
+msgid "Idle Processes :"
+msgstr ""
+
+#: src/scene_objects/views/process_manager_view.py:26
+#, python-brace-format
+msgid "User Ragequits ({count} / {max}) :"
+msgstr ""
+
+#: src/scene_objects/views/score_manager_view.py:14
+#: src/scene_objects/views/score_manager_view.py:19
+#: src/scene_objects/views/score_manager_view.py:24
+msgid "Score: "
+msgstr ""
+
+#: src/scene_objects/views/uptime_manager_view.py:14
+#: src/scene_objects/views/uptime_manager_view.py:19
+#: src/scene_objects/views/uptime_manager_view.py:24
+msgid "Uptime : "
+msgstr ""
+
+#: src/scenes/how_to_play.py:13
+msgid "In this game, you are the operating system of a computer."
+msgstr ""
+
+#: src/scenes/how_to_play.py:14
+msgid "You have to manage processes, memory, and input/output (I/O) events."
+msgstr ""
+
+#: src/scenes/how_to_play.py:22
+msgid "At the top of the screen, you can see your CPUs."
+msgstr ""
+
+#: src/scenes/how_to_play.py:30
+msgid "Under your CPUs, you have the list of your idle processes."
+msgstr ""
+
+#: src/scenes/how_to_play.py:38
+msgid "You can click on an idle process to assign it to an available CPU."
+msgstr ""
+
+#: src/scenes/how_to_play.py:47
+msgid ""
+"The same way, you can click on a running process to remove it from its "
+"CPU."
+msgstr ""
+
+#: src/scenes/how_to_play.py:56
+msgid ""
+"Over time, idle processes go through 6 starvation levels. Each starvation"
+" level is represented by a different color and emoji."
+msgstr ""
+
+#: src/scenes/how_to_play.py:57
+msgid ""
+"Assigning a process to a CPU allows it to go back to the first starvation"
+" level after a certain time."
+msgstr ""
+
+#: src/scenes/how_to_play.py:70
+msgid "Some processes have a crown emoji. These are priority processes."
+msgstr ""
+
+#: src/scenes/how_to_play.py:71
+msgid ""
+"Priority processes require more CPU time. When idle, they go through "
+"starvation levels faster than normal processes."
+msgstr ""
+
+#: src/scenes/how_to_play.py:84
+msgid "Starvation levels help you know which processes have been idle the longest. When a process stays idle for too long, it dies."
+msgstr ""
+
+#: src/scenes/how_to_play.py:85
+msgid ""
+"the user becomes impatient and kills it. Your job is to avoid this by "
+"swapping processes in and out of CPUs."
+msgstr ""
+
+#: src/scenes/how_to_play.py:94
+msgid ""
+"A process can also terminate gracefully. In that case, you can simply "
+"remove it by clicking on it."
+msgstr ""
+
+#: src/scenes/how_to_play.py:102
+msgid ""
+"Sometimes, a running process becomes blocked because it is waiting for an"
+" I/O event."
+msgstr ""
+
+#: src/scenes/how_to_play.py:103
+msgid ""
+"Blocked processes waste CPU time. It is a good idea to remove them from "
+"their CPU until they are unblocked."
+msgstr ""
+
+#: src/scenes/how_to_play.py:111
+msgid "When you have blocked processes, watch the I/O event bar."
+msgstr ""
+
+#: src/scenes/how_to_play.py:112
+msgid ""
+"Make sure to click on it when it has events, otherwise your blocked "
+"processes will stay blocked until they starve."
+msgstr ""
+
+#: src/scenes/how_to_play.py:121
+msgid ""
+"You also have to manage memory! Processes create memory pages when they "
+"run."
+msgstr ""
+
+#: src/scenes/how_to_play.py:122
+msgid ""
+"Pages that are currently in use appear in white. Currently unused pages "
+"appear in grey."
+msgstr ""
+
+#: src/scenes/how_to_play.py:130
+msgid "Sometimes, you will run out of RAM and new pages will be written on disk."
+msgstr ""
+
+#: src/scenes/how_to_play.py:131
+msgid ""
+"You can move pages between RAM and disk by clicking on them. A small "
+"delay will be involved."
+msgstr ""
+
+#: src/scenes/how_to_play.py:140
+msgid ""
+"Processes can only use pages from RAM. A process will blink if trying to "
+"use pages that are on disk."
+msgstr ""
+
+#: src/scenes/how_to_play.py:141
+msgid ""
+"This is when you need to swap pages! The pages that the process is trying"
+" to access will also blink."
+msgstr ""
+
+#: src/scenes/how_to_play.py:151
+msgid ""
+"If you don't swap a process' pages when needed, the process will "
+"eventually starve and get killed."
+msgstr ""
+
+#: src/scenes/how_to_play.py:160
+msgid ""
+"Once the number of killed processes reaches 10, the user gets really "
+"angry and reboots you."
+msgstr ""
+
+#: src/scenes/how_to_play.py:161
+msgid ""
+"The game is then over. Your goal is to survive as long as possible "
+"without getting rebooted!"
+msgstr ""
+
+#: src/game_info.py:3
+msgid "You're the OS!"
+msgstr ""
+
+#: src/scenes/main_menu.py:46
+msgid "Play"
+msgstr ""
+
+#: src/scenes/main_menu.py:52
+msgid "How to Play"
+msgstr ""
+
+#: src/scenes/main_menu.py:67
+msgid "About"
+msgstr ""
+
+#: src/scenes/stage.py:92
+msgid "Menu"
+msgstr ""
+

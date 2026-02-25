@@ -1,0 +1,421 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2025-11-24 23:49+0800\n"
+"PO-Revision-Date: 2025-12-04 10:57+0800\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.8\n"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:17
+msgid "# CPUs"
+msgstr "CPU 数量"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:19
+msgid "# Processes at startup"
+msgstr "初始进程数"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:23
+msgid "# RAM Rows"
+msgstr "内存行数"
+
+#: src/scenes/how_to_play.py:94
+msgid "A process can also terminate gracefully. In that case, you can simply remove it by clicking on it."
+msgstr "有些进程会自行正常退出。这种情况下，点击即可将其移除。"
+
+#: src/scenes/main_menu.py:67
+msgid "About"
+msgstr "关于"
+
+#: src/scene_objects/views/about_dialog_view.py:42
+msgid "All emojis are from OpenMoji.org (CC BY-SA 4.0)."
+msgstr "所有表情符号来自 OpenMoji.org（CC BY-SA 4.0）"
+
+#: src/scene_objects/views/about_dialog_view.py:27
+msgid "Asset Credits and Licenses:"
+msgstr "资源鸣谢与授权说明："
+
+#: src/scenes/how_to_play.py:57
+msgid "Assigning a process to a CPU allows it to go back to the first starvation level after a certain time."
+msgstr "将进程分配到 CPU 后，它会在一段时间内恢复到第一级饥饿状态。"
+
+#: src/scenes/how_to_play.py:22
+msgid "At the top of the screen, you can see your CPUs."
+msgstr "屏幕顶部显示的是你的多个 CPU。"
+
+#: src/scene_objects/process_manager.py:114
+msgid "Auto-Sort"
+msgstr "自动排序"
+
+#: src/scenes/how_to_play.py:103
+msgid "Blocked processes waste CPU time. It is a good idea to remove them from their CPU until they are unblocked."
+msgstr "被阻塞的进程会白白占用 CPU，将其移出 CPU 是明智之举。"
+
+#: src/scene_objects/custom_settings_dialog.py:104
+msgid "Cancel"
+msgstr "取消"
+
+#: src/scene_objects/about_dialog.py:11 src/scene_objects/hotkey_dialog.py:11
+#: src/scene_objects/in_game_menu_dialog.py:13
+msgid "Close"
+msgstr "关闭"
+
+#: src/scene_objects/views/cpu_view.py:13
+msgid "CPU "
+msgstr "CPU"
+
+#: src/auto.py:107 src/scenes/main_menu.py:39 src/scenes/main_menu.py:91
+msgid "Custom"
+msgstr "自定义"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:15
+msgid "Custom Settings"
+msgstr "自定义设置"
+
+#: src/auto.py:141 src/scenes/main_menu.py:134
+msgid "Difficulty: "
+msgstr "难度："
+
+#: src/scenes/main_menu.py:77
+msgid "Language"
+msgstr "语言"
+
+#: src/config/difficulty_levels.py:95
+msgid "Easy"
+msgstr "简单"
+
+#: src/config/difficulty_levels.py:96
+msgid "Normal"
+msgstr "普通"
+
+#: src/config/difficulty_levels.py:97
+msgid "Hard"
+msgstr "困难"
+
+#: src/config/difficulty_levels.py:98
+msgid "Harder"
+msgstr "加难"
+
+#: src/config/difficulty_levels.py:99
+msgid "Insane"
+msgstr "疯狂"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:35
+msgid "Enable Graceful Termination"
+msgstr "启用「正常终止」"
+
+#: src/constants.py:40
+msgid "None"
+msgstr "无"
+
+#: src/constants.py:41
+msgid "Low"
+msgstr "低"
+
+#: src/constants.py:42
+msgid "Medium"
+msgstr "中"
+
+#: src/constants.py:43
+msgid "High"
+msgstr "高"
+
+#: src/constants.py:44
+msgid "Higher"
+msgstr "更高"
+
+#: src/scene_objects/views/about_dialog_view.py:30
+msgid "Game icon/logo: original image by Muhammat Sukirman (CC BY 3.0)."
+msgstr "游戏图标 / 标志：原图作者 Muhammat Sukirman（CC BY 3.0）"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:14 src/scenes/main_menu.py:60
+msgid "Hotkeys"
+msgstr "快捷键"
+
+#: src/scenes/main_menu.py:52
+msgid "How to Play"
+msgstr "玩法说明"
+
+#: src/scene_objects/views/io_queue_view.py:26
+#, python-brace-format
+msgid "I/O EVENTS ({count})"
+msgstr "I/O 事件（{count}）"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:33
+msgid "I/O Probability"
+msgstr "I/O 事件概率"
+
+#: src/scene_objects/views/process_manager_view.py:14
+msgid "Idle Processes :"
+msgstr "空闲进程："
+
+#: src/scenes/how_to_play.py:151
+msgid "If you don't swap a process' pages when needed, the process will eventually starve and get killed."
+msgstr "如果未及时交换页面，进程最终会因饥饿而被杀死。"
+
+#: src/scene_objects/views/about_dialog_view.py:46
+msgid "Image in the \"YOU GOT REBOOTED!\" dialog is by Aleksandar Cvetanović (CC0)."
+msgstr "「你被重启了！」对话框中的图片由 Aleksandar Cvetanović 提供（CC0）"
+
+#: src/scenes/how_to_play.py:13
+msgid "In this game, you are the operating system of a computer."
+msgstr "在这款游戏中，你就是一台计算机的操作系统。"
+
+#: src/scene_objects/game_over_dialog.py:20
+msgid "Main Menu"
+msgstr "主菜单"
+
+#: src/scenes/how_to_play.py:112
+msgid "Make sure to click on it when it has events, otherwise your blocked processes will stay blocked until they starve."
+msgstr "务必及时处理事件，否则进程将一直阻塞，直至「饿死」。"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:21
+msgid "Max # Processes"
+msgstr "最大进程数"
+
+#: src/scene_objects/views/page_manager_view.py:13
+msgid "Memory Pages in RAM :"
+msgstr "内存中的页面："
+
+#: src/scene_objects/views/page_manager_view.py:15
+msgid "Memory Pages on Disk :"
+msgstr "磁盘中的页面："
+
+#: src/scenes/stage.py:92
+msgid "Menu"
+msgstr "菜单"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:29
+msgid "New Process Probability"
+msgstr "新进程出现概率"
+
+#: src/scene_objects/custom_settings_dialog.py:81
+#: src/scene_objects/custom_settings_dialog.py:85
+#: src/scene_objects/custom_settings_dialog.py:129
+msgid "No"
+msgstr "否"
+
+#: src/scenes/how_to_play.py:160
+msgid "Once the number of killed processes reaches 10, the user gets really angry and reboots you."
+msgstr "当被杀死的进程达到 10 个，用户将暴怒并重启你。"
+
+#: src/scenes/how_to_play.py:56
+msgid "Over time, idle processes go through 6 starvation levels. Each starvation level is represented by a different color and emoji."
+msgstr "随着时间推移，空闲进程会经历 6 个「饥饿等级」，每一级都用不同的颜色和表情表示。"
+
+#: src/scenes/how_to_play.py:122
+msgid "Pages that are currently in use appear in white. Currently unused pages appear in grey."
+msgstr "正在使用的页面显示为白色，未使用的显示为灰色。"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:27
+msgid "Parallel Swaps"
+msgstr "并行交换"
+
+#: src/scenes/main_menu.py:46
+msgid "Play"
+msgstr "开始游戏"
+
+#: src/scene_objects/game_over_dialog.py:16
+msgid "Play Again"
+msgstr "重新开始"
+
+#: src/scene_objects/views/about_dialog_view.py:34
+msgid "English primary font: VT323 by Peter Hull (SIL Open Font License)."
+msgstr "英文主字体：VT323，作者 Peter Hull（SIL Open Font License）"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:31
+msgid "Priority Process Probability"
+msgstr "高优先级进程概率"
+
+#: src/scenes/how_to_play.py:71
+msgid "Priority processes require more CPU time. When idle, they go through starvation levels faster than normal processes."
+msgstr "高优先级进程需求更多 CPU 时间，在空闲时比普通进程「饿得更快」。"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:30
+msgid "Process I/O events"
+msgstr "处理 I/O 事件"
+
+#: src/scenes/how_to_play.py:140
+msgid "Processes can only use pages from RAM. A process will blink if trying to use pages that are on disk."
+msgstr "进程只能使用内存中的页面。若进程试图访问磁盘页面，它会闪烁提示。"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:34
+msgid "Remove process from a CPU between #1 and #9"
+msgstr "将进程从 1～9 号 CPU 移除"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:42
+msgid "Remove process from a CPU between #11 and #16"
+msgstr "将进程从 11～16 号 CPU 移除"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:38
+msgid "Remove process from CPU #10"
+msgstr "将进程从 10 号 CPU 移除"
+
+#: src/scene_objects/in_game_menu_dialog.py:11
+msgid "Restart Game"
+msgstr "重启游戏"
+
+#: src/scene_objects/in_game_menu_dialog.py:12
+msgid "Return to Main Menu"
+msgstr "返回主菜单"
+
+#: src/scene_objects/views/game_over_dialog_view.py:24
+msgid "SCORE: "
+msgstr "得分："
+
+#: src/scene_objects/views/score_manager_view.py:14
+#: src/scene_objects/views/score_manager_view.py:19
+#: src/scene_objects/views/score_manager_view.py:24
+msgid "Score: "
+msgstr "得分："
+
+#: src/scene_objects/views/about_dialog_view.py:38
+msgid "English secondary font: Victor Mono by Rune Bjørnerås (SIL Open Font License)."
+msgstr "英文副字体：Victor Mono，作者 Rune Bjørnerås（SIL Open Font License）"
+
+#: src/scene_objects/views/about_dialog_view.py:41
+msgid "Chinese font: Zpix (最像素) by SolidZORO (see license & pricing at https://github.com/SolidZORO/zpix-pixel-font)."
+msgstr "中文字体：Zpix（最像素），作者 SolidZORO（授权与价格信息见 https://github.com/SolidZORO/zpix-pixel-font）"
+
+#: src/scene_objects/views/about_dialog_view.py:48
+msgid "Chinese font: Zpix (最像素) by SolidZORO"
+msgstr "中文字体：Zpix（最像素），作者 SolidZORO"
+
+#: src/scene_objects/views/about_dialog_view.py:52
+msgid "(see license & pricing at https://github.com/SolidZORO/zpix-pixel-font)."
+msgstr "（授权与价格信息见 https://github.com/SolidZORO/zpix-pixel-font）"
+
+#: src/scene_objects/views/difficulty_selection_label_view.py:12
+msgid "Select Difficulty:"
+msgstr "选择难度："
+
+#: src/scenes/how_to_play.py:70
+msgid "Some processes have a crown emoji. These are priority processes."
+msgstr "带有皇冠图标的进程是高优先级进程。"
+
+#: src/scenes/how_to_play.py:102
+msgid "Sometimes, a running process becomes blocked because it is waiting for an I/O event."
+msgstr "有时，运行中的进程会因等待 I/O 事件而阻塞。"
+
+#: src/scenes/how_to_play.py:130
+msgid "Sometimes, you will run out of RAM and new pages will be written on disk."
+msgstr "当内存耗尽时，新页面会被写入磁盘。"
+
+#: src/scene_objects/sort_button.py:9
+msgid "Sort"
+msgstr "排序"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:50
+msgid "Sort Processes (once Sort button is available)"
+msgstr "排序进程（「排序」按钮可用后）"
+
+#: src/scene_objects/custom_settings_dialog.py:101
+msgid "Start"
+msgstr "开始"
+
+#: src/scenes/how_to_play.py:84
+msgid "Starvation levels help you know which processes have been idle the longest. When a process stays idle for too long, it dies."
+msgstr "饥饿等级可以帮助你判断哪些进程闲置时间最长。如果进程闲置时间过长，它就会死亡。"
+
+#: src/scene_objects/views/hotkey_dialog_view.py:17
+msgid "Step up your game by using these hotkeys:"
+msgstr "使用这些快捷键，让你的操作更高效："
+
+#: src/scene_objects/views/hotkey_dialog_view.py:46
+msgid "Swap a whole row of memory pages at once"
+msgstr "一次性交换整行内存页"
+
+#: src/scene_objects/views/custom_settings_dialog_view.py:25
+msgid "Swap Latency"
+msgstr "交换延迟"
+
+#: src/scenes/how_to_play.py:161
+msgid "The game is then over. Your goal is to survive as long as possible without getting rebooted!"
+msgstr "届时游戏结束。你的目标是尽可能存活更久，不被重启！"
+
+#: src/scenes/how_to_play.py:47
+msgid "The same way, you can click on a running process to remove it from its CPU."
+msgstr "同样地，点击正在运行的进程，可以将它从 CPU 上移除。"
+
+#: src/scenes/how_to_play.py:85
+msgid "the user becomes impatient and kills it. Your job is to avoid this by swapping processes in and out of CPUs."
+msgstr "当进程空闲太久，用户会变得不耐烦，并将其强行终止。你的任务就是通过合理调度进程，避免这种情况发生。"
+
+#: src/scene_objects/views/about_dialog_view.py:21
+msgid "This game is published under the GNU General Public License Version 3."
+msgstr "本游戏基于 GNU通用公共许可证第3版 发布"
+
+#: src/scenes/how_to_play.py:141
+msgid "This is when you need to swap pages! The pages that the process is trying to access will also blink."
+msgstr "这正是你该进行页面交换的时候。被访问的页面本身也会闪烁。"
+
+#: src/scenes/how_to_play.py:30
+msgid "Under your CPUs, you have the list of your idle processes."
+msgstr "在 CPU 下方，是处于空闲状态的进程列表。"
+
+#: src/scene_objects/views/uptime_manager_view.py:14
+#: src/scene_objects/views/uptime_manager_view.py:19
+#: src/scene_objects/views/uptime_manager_view.py:24
+msgid "Uptime : "
+msgstr "运行时间："
+
+#: src/scene_objects/views/game_over_dialog_view.py:20
+msgid "UPTIME: "
+msgstr "运行时间："
+
+#: src/scene_objects/views/process_manager_view.py:26
+#, python-brace-format
+msgid "User Ragequits ({count} / {max}) :"
+msgstr "用户怒退次数（{count} / {max}）："
+
+#: src/scene_objects/views/about_dialog_view.py:17
+msgid "Version "
+msgstr "版本"
+
+#: src/scenes/how_to_play.py:111
+msgid "When you have blocked processes, watch the I/O event bar."
+msgstr "如果有阻塞进程，请留意 I/O 事件栏。"
+
+#: src/scene_objects/custom_settings_dialog.py:81
+#: src/scene_objects/custom_settings_dialog.py:83
+msgid "Yes"
+msgstr "是"
+
+#: src/scenes/how_to_play.py:121
+msgid "You also have to manage memory! Processes create memory pages when they run."
+msgstr "你还必须管理内存！进程运行时会创建内存页。"
+
+#: src/scenes/how_to_play.py:38
+msgid "You can click on an idle process to assign it to an available CPU."
+msgstr "点击空闲进程，可以将它分配到可用的 CPU 上运行。"
+
+#: src/scenes/how_to_play.py:131
+msgid "You can move pages between RAM and disk by clicking on them. A small delay will be involved."
+msgstr "你可以点击页面，在内存与磁盘之间移动它们。交换过程会有短暂延迟。"
+
+#: src/scene_objects/views/game_over_dialog_view.py:18
+msgid "YOU GOT REBOOTED!"
+msgstr "你被重启了！"
+
+#: src/scenes/how_to_play.py:14
+msgid "You have to manage processes, memory, and input/output (I/O) events."
+msgstr "你必须管理进程、内存，还有输入 / 输出（I/O）事件。"
+
+#: src/game_info.py:3
+msgid "You're the OS!"
+msgstr "转生为操作系统"
+
+#. about_dialog_view: Localization Team credits
+msgid "Localization Team"
+msgstr "本地化团队"
+
+msgid "Henry Chin from Beijing Language and Culture University"
+msgstr "秦焕然 北京语言大学"
+
+msgid "Neil Fan from Beijing Language and Culture University"
+msgstr "范兴李 北京语言大学"

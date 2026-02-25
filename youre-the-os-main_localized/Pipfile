@@ -1,0 +1,25 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pygame = "*"
+pyinstaller = "*"
+
+[dev-packages]
+pygbag = "*"
+pylint = "*"
+autopep8 = "*"
+pytest = "*"
+pyinstaller = "*"
+
+[requires]
+python_version = "3.12"
+
+[scripts]
+desktop = "python ./run-desktop.py"
+auto = "python ./run-auto.py"
+sandbox = "python ./run-sandbox.py"
+web = "python ./run-web.py"
+pylint = "pylint ./src"
